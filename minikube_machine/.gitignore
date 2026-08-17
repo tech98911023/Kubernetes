@@ -1,0 +1,6 @@
+deploy
+deploy.pub
+.terraform
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
